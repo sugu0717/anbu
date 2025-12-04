@@ -1,0 +1,190 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #111;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.7), transparent);
+  position: fixed;
+  width: 100%;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #e50914;
+}
+
+nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+
+.hero {
+  height: 60vh;
+  background: url("https://picsum.photos/seed/netflix/1600/900") center/cover no-repeat;
+  display: flex;
+  align-items: flex-end;
+  padding: 60px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: white;
+  padding: 10px 25px;
+  color: black;
+  border: none;
+  margin-right: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-secondary {
+  background-color: rgba(109, 109, 110, 0.7);
+  color: white;
+}
+
+
+.row {
+  margin-top: 25px;
+  padding: 0 20px;
+}
+
+.row h2 {
+  margin-bottom: 10px;
+}
+
+.row-posters {
+  display: flex;
+  overflow-x: scroll;
+  gap: 10px;
+  padding-bottom: 20px;
+}
+
+.row-posters img {
+  width: 200px;
+  max-height: 120px;
+  object-fit: cover;
+  transition: transform 0.3s;
+  border-radius: 4px;
+}
+
+.row-posters img:hover {
+  transform: scale(1.2);
+}
+
+
+.row-posters::-webkit-scrollbar {
+  display: none;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+/* Background */
+.background {
+    background: url("https://assets.nflxext.com/ffe/siteui/vlv3/8e5a6c51-fd2a-482d-a057-962f8d8338ae/2a95df05-bd0a-4d65-a16e-2c76ed05a526/IN-en-20240219-popsignuptwoweeks-perspective_alpha_website_large.jpg");
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.overlay {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+/* Login Box */
+.login-box {
+    position: relative;
+    width: 320px;
+    background: rgba(0,0,0,0.75);
+    padding: 40px;
+    border-radius: 5px;
+    margin: 80px auto;
+    z-index: 2;
+}
+
+.login-box h1 {
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    background: #333;
+    color: #fff;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #e50914;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #f6121d;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.options a {
+    color: #b3b3b3;
+    text-decoration: none;
+}
+
+.signup-text {
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+.signup-text a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
